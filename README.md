@@ -2,11 +2,21 @@
 
 Pronouns: He/Him · CDMX, México
 
+```
+⣠⡀⠀⠀⠀⠀⠀⢠⣠⣄⡀⠀⣀⣀⣀⣤⣀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀
+⣿⣿⣿⠶⠶⠶⢾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡷⠶⠶⠶⢾⣿⣿⣿⣿ ──▶ Hola mundo cruel
+⠙⠁⠀⠀⠀⠀⠀⠘⠙⠋⠁⠀⠉⠉⠉⠛⠉⠀⠀⠀⠀⠀⠀⠀⠉⠉⠉
+```
+
 I'm doing my **Master in Computer Science and
 Engineering** at [UNAM](https://en.wikipedia.org/wiki/National_Autonomous_University_of_Mexico),
 working on *low-resource NLP* and *Automatic Speech Translation* for indigenous
 languages of Mexico at [Laboratorio L52+](https://l52mas.gitlab.io/) (DCC, IIMAS,
 UNAM).
+
+I'm also interested in *local LLMs*, *small language models* (SMLs) and *PEFT*
+— training and adapting models on modest hardware is what makes low-resource
+work feasible.
 
 ### Publications 📄
 
