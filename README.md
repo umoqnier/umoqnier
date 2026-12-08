@@ -1,31 +1,43 @@
 ## Hola, soy Diego Barriga 🚲
 
-Pronouns: He/Him
+Pronouns: He/Him · CDMX, México
 
-I'm a Computer Engineer from [National Autonomous University of
-Mexico](https://en.wikipedia.org/wiki/National_Autonomous_University_of_Mexico)
-with focus on *Natural Language Processing* applied to indigenous languages.
-Currently, I'm an adjunct lecturer at *School of Science* and *IIMAS*, UNAM and
-I conduct lectures about Compilers and NLP. My lab material are publicy available:
+I'm doing my **Master in Computer Science and
+Engineering** at [UNAM](https://en.wikipedia.org/wiki/National_Autonomous_University_of_Mexico),
+working on *low-resource NLP* and *Automatic Speech Translation* for indigenous
+languages of Mexico at [Laboratorio L52+](https://l52mas.gitlab.io/) (DCC, IIMAS,
+UNAM).
 
-- [Computer Linguistics 2024-1](https://github.com/umoqnier/cl-2024-1-lab)
-- [Computer Linguistics 2024-2](https://github.com/umoqnier/cl-2024-2-lab)
+### Publications 📄
+
+- [Mapudungun-Spanish Speech Translation: A Low-Resource End-to-End System for the IWSLT 2026 Shared Task](https://aclanthology.org/2026.iwslt-1.26/)
+    - IWSLT 2026 · my master's research
+- [Automatic Interlinear Glossing for Otomi language](https://aclanthology.org/2021.americasnlp-1.5/)
+    - AmericasNLP 2021 · my bachelor's thesis
+
+### Teaching 🎓
+
+I was a teaching assistant at *School of Sciences* and *IIMAS*, UNAM (Computer
+Linguistics, Neural Networks, NLP). My lab material is publicly available:
+
+- [Computer Linguistics 2026-2](https://github.com/umoqnier/cl-2026-2-lab)
 - [Selected Themes on Computer Linguistics 2025-2](https://github.com/umoqnier/st-cl-2025-2-lab)
 
-I used to work at Mercado Libre as a *Machine Learning Operations (MLOps)*
-monitoring models for fraud prevention at large scale and currently I'm in the process of
-applying for a master's degree.
+### Work 🛠️
+
+Previously a *Data Quality Engineer* at the **Mozilla Foundation** and an
+*MLOps Engineer* at **Mercado Libre**, monitoring fraud-prevention models at
+large scale.
+
+### Free software 🆓
 
 I like the free software movement and free tools like GNU/Linux distros,
-VIM-like editors and every piece of software that respects our freedom. Here
-are some cool projects I have contributed to:
+VIM-like editors and every piece of software that respects our freedom. Some
+projects I contribute to:
 
+- [Esquite](https://github.com/ElotlMX/Esquite) — framework for parallel corpora
+- [py-elotl](https://github.com/ElotlMX/py-elotl) — NLP for low-resource languages spoken in Mexico
 - [Automatic Otomi Glosser](https://github.com/umoqnier/otomi-morph-segmenter)
-    - My bachelor's thesis
-- [Esquite](https://github.com/ElotlMX/Esquite)
-    - Framework for parallel corpora
-- [py-elotl](https://github.com/ElotlMX/py-elotl)
-    - Python package for Natural Language Processing (NLP), focused on low-resource languages spoken in Mexico.
 
 ### Hobbies 🌱
 
